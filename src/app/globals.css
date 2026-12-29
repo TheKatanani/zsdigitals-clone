@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-poppins: var(--font-poppins-next), "Poppins", sans-serif;
+  --font-inter: var(--font-inter-next), "Inter", sans-serif;
+  --font-arabic: var(--font-arabic-next), "Noto Sans Arabic", sans-serif;
+  --color-bg-primary: #050508;
+  --color-bg-secondary: #0a0a12;
+  --color-brand-purple: #7c3aed;
+  --color-brand-purple-dark: #6d28d9;
+  --color-brand-purple-light: #a855f7;
+  --color-brand-cyan: #06b6d4;
+}
+
+@layer base {
+  html {
+    background-color: #050508;
+    color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050508;
+    color: #ffffff;
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="ar"] body,
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3,
+  html[lang="ar"] h4 {
+    font-family: var(--font-arabic);
+  }
+}
+
+.font-heading {
+  font-family: var(--font-poppins);
+}
+
+html[lang="ar"] .font-heading {
+  font-family: var(--font-arabic);
+  letter-spacing: 0 !important;
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-ltr 32s linear infinite;
+}
+
+html[dir="rtl"] .animate-marquee {
+  animation-name: marquee-rtl;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}

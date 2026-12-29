@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "title": "ZS Digitals — AI-Powered Marketing & High-Converting Ads Agency",
+    "description": "ZS Digitals helps brands scale with powerful AI content, engaging UGC videos, and result-driven advertising strategies."
+  },
+  "nav": {
+    "brand": "ZS Digitals",
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "caseStudies": "Case Studies",
+    "more": "More",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "switchLang": "عربي",
+    "switchLangAria": "Switch language to Arabic",
+    "cta": "Free Consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "badge": "Powered by AI",
+    "titleBefore": "Grow Faster with ",
+    "titleGradient": "AI-Powered",
+    "titleAfter": " Marketing",
+    "subtitle": "ZS Digitals helps brands scale with powerful AI content, engaging UGC videos, and result-driven advertising strategies.",
+    "primaryCta": "Get Free Consultation",
+    "secondaryCta": "View Portfolio",
+    "stats": {
+      "years": { "value": "3+", "label": "Years Experience" },
+      "roi": { "value": "200%", "label": "Avg. ROI Increase" },
+      "impressions": { "value": "1M+", "label": "Ad Impressions" },
+      "platforms": { "value": "5+", "label": "Platforms" }
+    }
+  },
+  "services": {
+    "eyebrow": "What We Do",
+    "heading": "Our Core Services",
+    "learnMore": "Learn more",
+    "items": {
+      "social": {
+        "title": "Social Media Management",
+        "description": "25 pieces/month. Professional reels, posts, copywriting & daily story management."
+      },
+      "aiAds": {
+        "title": "AI Ad Creatives",
+        "description": "25 AI-generated video ads/month. Competitor analysis, strategy & tailored copywriting."
+      },
+      "paidAds": {
+        "title": "Paid Advertisement",
+        "description": "The complete growth package. Organic + AI creatives + aggressive multi-platform media buying."
+      }
+    }
+  },
+  "platforms": {
+    "heading": "Platforms We Work On",
+    "items": [
+      "Google Ads",
+      "Meta Ads",
+      "TikTok Ads",
+      "LinkedIn Ads",
+      "Snapchat Ads",
+      "Reddit Ads",
+      "Pinterest Ads",
+      "Telegram"
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "Why ZS Digitals",
+    "heading": "Results That Speak for Themselves",
+    "intro": "We combine cutting-edge AI technology with proven marketing strategies to deliver measurable results for every client.",
+    "points": [
+      "AI-powered content production",
+      "Data-driven marketing approach",
+      "Expertise across multiple platforms",
+      "Focus on real business growth"
+    ],
+    "imageAlt": "Marketing analytics dashboard",
+    "roiValue": "+200%",
+    "roiLabel": "Avg. ROI Increase"
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "heading": "What Our Clients Say",
+    "items": [
+      {
+        "quote": "\"In a single day, we built their brand theme, logo, ad copy, and AI UGC video creatives, then launched the campaign. The result: 9 wholesale deals + 1 lead requesting 100 units.\"",
+        "name": "AMX Custom Print",
+        "subtitle": "Australia · Wholesale Apparel"
+      },
+      {
+        "quote": "\"Full-stack launch: brand identity, social media, website, content production, and paid campaigns — delivered 200+ qualified leads in under a month.\"",
+        "name": "AMTCO Ceramics",
+        "subtitle": "Saudi Arabia · Premium Tiles & Construction"
+      },
+      {
+        "quote": "\"End-to-end marketing campaign for an education provider — drove 900+ enrollment leads through targeted creatives and high-performing paid funnels.\"",
+        "name": "Educational Institute",
+        "subtitle": "Education · Enrollment Marketing"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Grow Your Business?",
+    "subtitle": "Start your journey with ZS Digitals today and experience the power of AI-driven marketing.",
+    "button": "Start Today"
+  },
+  "footer": {
+    "newsletterHeading": "Stay Updated",
+    "newsletterSubtitle": "Get the latest updates, tips, and strategies in digital marketing.",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "subscribedMessage": "Thanks! This is a static demo — no email was sent.",
+    "tagline": "Powered by AI. Driven by Results.",
+    "columns": {
+      "company": {
+        "title": "Company",
+        "about": "About",
+        "careers": "Careers",
+        "contact": "Contact"
+      },
+      "services": {
+        "title": "Services",
+        "social": "Social Media Management",
+        "aiAds": "AI Ad Creatives",
+        "paidAds": "Paid Advertisement"
+      },
+      "resources": {
+        "title": "Resources",
+        "caseStudies": "Case Studies",
+        "portfolio": "Portfolio"
+      }
+    },
+    "copyright": "© 2026 ZS Digitals. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "whatsappAria": "Chat on WhatsApp (placeholder button)"
+}
